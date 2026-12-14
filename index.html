@@ -4,80 +4,77 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ilanchezhian Kuppusamy – Staff Engineer</title>
-<meta name="description" content="Staff Engineer with 19+ years of experience in enterprise mobility, security, and iOS/macOS solutions.">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F5C73'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='-apple-system,Helvetica,Arial,sans-serif' font-size='30' font-weight='700' fill='white'%3EIK%3C/text%3E%3C/svg%3E">
+<meta name="description" content="Staff Engineer with 19+ years of software engineering experience, including 13 years at VMware/Omnissa. Enterprise mobility, security, and iOS/macOS solutions.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F4C5C'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia,serif' font-size='30' font-weight='700' fill='white'%3EIK%3C/text%3E%3C/svg%3E">
 <style>
 :root{
-  --paper:#F5F5F7; --surface:#FFFFFF; --ink:#1D1D1F; --muted:#5F6368; --rule:#D8DADD;
-  --accent:#0F5C73; --accent-soft:#DCEBF0;
-  --sf:-apple-system,BlinkMacSystemFont,"SF Pro Text","SF Pro Display","Helvetica Neue","Segoe UI",Roboto,Arial,sans-serif;
-  --sf-display:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue","Segoe UI",Roboto,Arial,sans-serif;
-  --mono:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,monospace;
+  --bg:#F6F5F2; --surface:#FFFFFF; --ink:#16212A; --muted:#58646E; --rule:#DAD8D2;
+  --accent:#0F4C5C; --accent-2:#8A5A12; --tint:#E3EDEF;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,Charter,Georgia,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
   color-scheme:light;
 }
 @media (prefers-color-scheme:dark){
-  :root{--paper:#000000; --surface:#1C1C1E; --ink:#F5F5F7; --muted:#A1A1A6; --rule:#38383A; --accent:#6FC3DA; --accent-soft:#17303A; color-scheme:dark}
+  :root{--bg:#0E1419; --surface:#151D24; --ink:#EDF1F3; --muted:#9AA7B0; --rule:#2A353E; --accent:#7CC4D6; --accent-2:#D9A860; --tint:#17303A; color-scheme:dark}
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--paper);color:var(--ink);font:400 1rem/1.6 var(--sf);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.65 var(--sans);-webkit-font-smoothing:antialiased}
 a{color:var(--accent);text-decoration:none}
 a:hover{text-decoration:underline;text-underline-offset:3px}
 a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:3px}
-h1,h2,h3{font-family:var(--sf-display);margin:0}
-.wrap{max-width:1040px;margin:0 auto;padding:0 1.5rem}
+h1,h2,h3{margin:0;font-family:var(--serif);font-weight:600}
+.wrap{max-width:1080px;margin:0 auto;padding:0 1.5rem}
 
-/* hero */
-header{background:var(--surface);border-bottom:1px solid var(--rule);padding:4rem 0 2.25rem}
-h1{font-size:clamp(2.4rem,7vw,4rem);font-weight:700;letter-spacing:-.035em;line-height:1.05}
-.role{font:600 1.3rem var(--sf-display);color:var(--accent);margin:.6rem 0 0;letter-spacing:-.01em}
-.summary{max-width:44rem;margin:1.25rem 0 0;font-size:1.125rem;line-height:1.6;color:var(--muted)}
-
-/* career bar: widths proportional to months worked */
-.career{margin-top:2.25rem}
-.bar{display:flex;gap:4px;height:2.5rem}
-.bar div{background:var(--accent-soft);color:var(--accent);border-radius:8px;padding:0 .75rem;font:600 .8125rem var(--sf);overflow:hidden;white-space:nowrap;display:flex;align-items:center}
-.bar div.long{background:var(--accent);color:var(--surface)}
-.bar div.now{background:var(--ink);color:var(--surface)}
-.ticks{display:flex;gap:4px;margin-top:.45rem;font:500 .75rem var(--sf);color:var(--muted)}
-.ticks span{padding-left:.75rem;white-space:nowrap;overflow:hidden}
+/* header */
+header{background:var(--surface);border-bottom:1px solid var(--rule);padding:3.5rem 0 2.5rem}
+h1{font-size:clamp(2.4rem,6.5vw,3.9rem);line-height:1.05;letter-spacing:-.02em;font-weight:700}
+.role{margin:.7rem 0 0;font-size:1.2rem;color:var(--accent);font-weight:600}
+.contact-row{display:flex;flex-wrap:wrap;gap:.35rem 1.5rem;margin:1.1rem 0 0;padding:0;list-style:none;font-size:.9375rem;color:var(--muted)}
+.contact-row a{color:var(--ink)}
+.summary{max-width:46rem;margin:1.6rem 0 0;font-size:1.125rem;line-height:1.7}
 
 /* layout */
-.grid{display:grid;grid-template-columns:250px 1fr;gap:3rem;padding:3rem 1.5rem 4rem}
-aside{font-size:.9375rem}
-aside section{margin-bottom:1.75rem;padding-bottom:1.75rem;border-bottom:1px solid var(--rule)}
-aside section:last-child{border-bottom:0}
-aside h2{font-size:.9375rem;font-weight:600;color:var(--muted);margin-bottom:.7rem;letter-spacing:0}
+.grid{display:grid;grid-template-columns:260px 1fr;gap:3.5rem;padding:3rem 1.5rem 4rem}
+@media (max-width:840px){.grid{grid-template-columns:1fr;gap:2rem}}
+aside section{margin-bottom:2rem}
+aside h2,main h2{font-size:1.35rem;letter-spacing:-.01em;margin-bottom:.9rem;padding-bottom:.5rem;border-bottom:2px solid var(--accent)}
+aside h3{font:600 .875rem var(--sans);color:var(--muted);margin:1rem 0 .4rem}
 aside ul{list-style:none;margin:0;padding:0}
-aside li{padding:.22rem 0}
-.contact li{overflow-wrap:anywhere}
-.chips{display:flex;flex-wrap:wrap;gap:.4rem}
-.chips li{padding:.2rem .65rem;background:var(--surface);border:1px solid var(--rule);border-radius:999px;font-size:.8125rem}
-@media (min-width:821px){aside{position:sticky;top:1.5rem;align-self:start}}
-@media (max-width:820px){.grid{grid-template-columns:1fr;gap:1rem}}
+.chips{display:flex;flex-wrap:wrap;gap:.35rem}
+.chips li{padding:.15rem .6rem;border:1px solid var(--rule);background:var(--surface);border-radius:4px;font-size:.8125rem}
+aside p{margin:0}
+.muted{color:var(--muted)}
 
 main section{margin-bottom:3rem}
-main>section>h2{font-size:1.5rem;font-weight:700;letter-spacing:-.02em;margin-bottom:1.25rem}
-.job{display:grid;grid-template-columns:140px 1fr;gap:1.5rem;padding:1.5rem;margin-bottom:1rem;background:var(--surface);border:1px solid var(--rule);border-radius:14px}
-.dates{font:500 .875rem/1.5 var(--sf);color:var(--muted)}
-.job h3{font-size:1.2rem;font-weight:600;letter-spacing:-.015em;line-height:1.25}
-.org{margin:.2rem 0 .8rem;color:var(--accent);font-weight:500}
-.job p{margin:.6rem 0}
-.job ul{margin:.6rem 0;padding-left:1.15rem}
-.job li{margin:.35rem 0}
+.job{padding:0 0 1.75rem 1.5rem;margin-left:.4rem;border-left:2px solid var(--rule);position:relative}
+.job:last-child{padding-bottom:0}
+.job::before{content:"";position:absolute;left:-7px;top:.5rem;width:12px;height:12px;border-radius:50%;background:var(--surface);border:2px solid var(--accent)}
+.job.current::before{background:var(--accent-2);border-color:var(--accent-2)}
+.job h3{font-size:1.2rem;line-height:1.3}
+.org{margin:.15rem 0 0;font-weight:600;color:var(--accent)}
+.dates{margin:.1rem 0 .7rem;font-size:.875rem;color:var(--muted)}
+.job p{margin:.5rem 0}
+.job ul{margin:.5rem 0;padding-left:1.1rem}
+.job li{margin:.4rem 0}
 .job li::marker{color:var(--accent)}
-.focus{font-size:.875rem;color:var(--muted);padding-top:.8rem;border-top:1px solid var(--rule)}
-.focus b{color:var(--ink);font-weight:600}
-@media (max-width:620px){.job{grid-template-columns:1fr;gap:.25rem;padding:1.25rem}}
 
-.patents{list-style:none;padding:0;margin:0;background:var(--surface);border:1px solid var(--rule);border-radius:14px}
-.patents li{display:grid;grid-template-columns:170px 1fr;gap:1.5rem;padding:.9rem 1.5rem;border-top:1px solid var(--rule)}
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
+.project{display:block;padding:1.1rem 1.25rem;background:var(--surface);border:1px solid var(--rule);border-radius:8px;color:var(--ink)}
+.project:hover{border-color:var(--accent);text-decoration:none}
+.project strong{display:block;font:600 1.1rem var(--serif);color:var(--accent)}
+.project span{display:block;margin-top:.15rem;font-size:.875rem;color:var(--muted);overflow-wrap:anywhere}
+
+.patents{list-style:none;margin:0 0 1rem;padding:0;background:var(--surface);border:1px solid var(--rule);border-radius:8px}
+.patents li{display:grid;grid-template-columns:165px 1fr;gap:1.25rem;padding:.8rem 1.25rem;border-top:1px solid var(--rule)}
 .patents li:first-child{border-top:0}
-.patents code{font:500 .875rem var(--mono);color:var(--accent)}
-@media (max-width:620px){.patents li{grid-template-columns:1fr;gap:0}}
+.patents b{font:600 .875rem ui-monospace,"SF Mono",Menlo,Consolas,monospace;color:var(--accent)}
+.sub{font:600 .875rem var(--sans);color:var(--muted);margin:1.25rem 0 .5rem}
+@media (max-width:600px){.patents li{grid-template-columns:1fr;gap:0}}
 
 footer{border-top:1px solid var(--rule);padding:1.5rem 0 3rem;color:var(--muted);font-size:.875rem}
+@media print{.career{display:none}body{background:#fff}}
 </style>
 </head>
 <body>
@@ -85,55 +82,43 @@ footer{border-top:1px solid var(--rule);padding:1.5rem 0 3rem;color:var(--muted)
   <div class="wrap">
     <h1>Ilanchezhian Kuppusamy</h1>
     <p class="role">Staff Engineer</p>
-    <p class="summary">19+ years of software engineering experience, including 13 years at VMware/Omnissa. Technical leadership and design and development of enterprise mobility, security, and iOS/macOS solutions. Now building health and wellness applications with Swift and SwiftUI. Contributor to multiple approved patents, with strengths in architecture, problem-solving, and engineering quality.</p>
-
-    <div class="career" role="img" aria-label="Career timeline: Tekton Technologies 2007 to 2010, Sourcebits 2010 to 2012, VMware/Omnissa 2012 to 2025, Airia 2025 to present">
-      <div class="bar" aria-hidden="true">
-        <div style="flex:43">Tekton</div>
-        <div style="flex:17" title="Sourcebits">Sourcebits</div>
-        <div class="long" style="flex:154">VMware / Omnissa</div>
-        <div class="now" style="flex:22">Airia</div>
-      </div>
-      <div class="ticks" aria-hidden="true">
-        <span style="flex:43">2007</span><span style="flex:17">2010</span><span style="flex:154">2012</span><span style="flex:22">2025</span>
-      </div>
-    </div>
+    <ul class="contact-row">
+      <li>Bangalore 560114, India</li>
+      <li><a href="tel:+919740759402">+91 9740759402</a></li>
+      <li><a href="mailto:ilanchezhiank@yahoo.com">ilanchezhiank@yahoo.com</a></li>
+      <li><a href="https://www.linkedin.com/in/ilanchezhiank/">LinkedIn</a></li>
+      <li><a href="https://github.com/ilanchezhiank">GitHub</a></li>
+    </ul>
+    <p class="summary">Staff Engineer with 19+ years of software engineering experience, including 13 years at VMware/Omnissa. Experienced in technical leadership and the design and development of enterprise mobility and security solutions for iOS and macOS. Currently developing health and wellness applications using Swift and SwiftUI. Contributor to multiple approved patents, with strengths in architecture, problem-solving, and engineering quality.</p>
   </div>
 </header>
 
 <div class="wrap grid">
   <aside>
-    <section class="contact">
-      <h2>Contact</h2>
-      <ul>
-        <li>Bangalore 560114, India</li>
-        <li><a href="tel:+919740759402">+(91)9740759402</a></li>
-        <li><a href="mailto:ilanchezhiank@yahoo.com">ilanchezhiank@yahoo.com</a></li>
-        <li><a href="https://www.linkedin.com/in/ilanchezhiank/" id="linkedin">LinkedIn</a></li>
-        <li><a href="https://github.com/ilanchezhiank" id="github">GitHub</a></li>
-      </ul>
-    </section>
     <section>
       <h2>Skills</h2>
+      <h3>Leadership &amp; Engineering</h3>
       <ul class="chips">
-        <li>Technical Leadership</li>
-        <li>Problem Solving</li>
-        <li>Quick Learner</li>
-        <li>Mobile Applications</li>
-        <li>Innovation</li>
-        <li>MDM</li>
-        <li>Mentorship</li>
+        <li>Technical Leadership</li><li>Software Architecture</li><li>MVVM</li><li>Clean Architecture</li><li>Modular Architecture</li><li>Problem Solving</li><li>Innovation</li><li>Code Quality &amp; Design Reviews</li><li>Automation Testing</li>
+      </ul>
+      <h3>Platforms &amp; Systems</h3>
+      <ul class="chips">
+        <li>iOS &amp; macOS Engineering</li><li>Mobile Applications</li><li>Mobile Device Management</li><li>Mobile Security</li><li>macOS Daemons</li><li>File Systems</li><li>App Extensions</li><li>System Extensions</li><li>Endpoint Security</li><li>Platform SSO</li><li>GitHub Workflows</li>
+      </ul>
+      <h3>Development &amp; Domain</h3>
+      <ul class="chips">
+        <li>Objective-C</li><li>Swift</li><li>SwiftUI</li><li>SDK Development</li><li>Health Data Interoperability</li><li>Data Synchronization</li><li>Encryption &amp; Decryption</li>
       </ul>
     </section>
     <section>
       <h2>Education</h2>
-      <p style="margin:0">BE ECE<br>College of Engineering Guindy<br><span style="color:var(--muted)">Jul 2002 – Sept 2007</span></p>
+      <p><b>BE, Electronics and Communication Engineering</b><br>College of Engineering, Guindy<br><span class="muted">Jul 2002 – Sep 2007</span></p>
     </section>
     <section>
-      <h2>Events</h2>
+      <h2>Awards &amp; Events</h2>
       <ul>
-        <li>Runner-up, Global Borathon in VMware (July 2023)</li>
-        <li>Runner-up, Borathon India (March 2014)</li>
+        <li style="margin-bottom:.6rem">Runner-up, Global Borathon in VMware<br><span class="muted">July 2023</span></li>
+        <li>Runner-up, Borathon India, VMware<br><span class="muted">March 2014</span></li>
       </ul>
     </section>
   </aside>
@@ -142,65 +127,75 @@ footer{border-top:1px solid var(--rule);padding:1.5rem 0 3rem;color:var(--muted)
     <section id="experience">
       <h2>Experience</h2>
 
-      <article class="job">
-        <div class="dates">Jan 2025 – Present</div>
-        <div>
-          <h3>Research &amp; Development</h3>
-          <p class="org">Airia, Bangalore</p>
-          <p>Designing and developing scalable health and wellness applications, including Arii, Nicoya, and HeadsUp, using Swift, SwiftUI, and modern iOS practices.</p>
-          <ul>
-            <li><b>Software architecture:</b> modular, scalable application architecture using MVVM and Clean Architecture principles.</li>
-            <li><b>SDK development:</b> extensible SDK capabilities for integration with third-party health and wellness applications.</li>
-            <li><b>Health data:</b> aggregation, synchronization, and integration of health data across applications.</li>
-            <li><b>Technical leadership:</b> guiding design decisions and promoting reusable components, engineering best practices, and scalable development approaches.</li>
-          </ul>
-          <p class="focus"><b>Core expertise:</b> Swift, SwiftUI, SDK Development, Health Data Interoperability, Data Synchronization, Modular Architecture.</p>
-        </div>
+      <article class="job current">
+        <h3>Research &amp; Development – Senior iOS Developer (IC Level 3)</h3>
+        <p class="org">Airia, Bangalore</p>
+        <p class="dates">Jan 2025 – Dec 2026</p>
+        <p>Designing and developing scalable health and wellness applications, including Arii, Nicoya, and HeadsUp, leveraging Swift, SwiftUI, and modern iOS practices.</p>
+        <ul>
+          <li><b>Software architecture:</b> driving modular and scalable application architecture using MVVM and Clean Architecture principles.</li>
+          <li><b>SDK development:</b> designing extensible SDK capabilities for integration with third-party health and wellness applications.</li>
+          <li><b>Health data:</b> developing solutions for health data aggregation, synchronization, and integration across applications.</li>
+          <li><b>Technical leadership:</b> technical design decisions and promoting reusable components, engineering best practices, and scalable development approaches.</li>
+        </ul>
       </article>
 
       <article class="job">
-        <div class="dates">Mar 2012 – Jan 2025</div>
-        <div>
-          <h3>Staff Engineer 1</h3>
-          <p class="org">VMware / Omnissa, Bangalore</p>
-          <p>Led projects and initiatives and provided technical leadership across the Workspace ONE product ecosystem, driving design and development of enterprise mobility and security solutions on iOS and macOS.</p>
-          <ul>
-            <li>Led technical initiatives across multiple products, taking complex engineering projects from design through delivery.</li>
-            <li>Influenced technical direction and engineering standards across cross-functional teams.</li>
-            <li>Resolved complex cross-product challenges and critical customer issues through root-cause analysis.</li>
-            <li>Championed code quality, design reviews, engineering best practices, and technical guidance.</li>
-            <li>Held key technical leadership roles on Workspace ONE Content, Workspace ONE for iOS/macOS, and Workspace ONE Hub for iOS/macOS.</li>
-          </ul>
-          <p class="focus"><b>Core expertise:</b> iOS/macOS Engineering, MDM, Mobile Security, macOS Daemons, File Systems, App Extensions, System Extensions, Endpoint Security, Encryption/Decryption, Platform SSO, UI Development, Testing.</p>
-        </div>
+        <h3>Staff Engineer 1</h3>
+        <p class="org">VMware / Omnissa, Bangalore</p>
+        <p class="dates">Mar 2012 – Jan 2025</p>
+        <p>Led engineering initiatives across the Workspace ONE ecosystem, designing and delivering enterprise mobility and security solutions for iOS and macOS.</p>
+        <ul>
+          <li>Drove complex projects from design through delivery across Workspace ONE Content for iOS, Workspace ONE for iOS and macOS, and Workspace ONE Hub for iOS and macOS.</li>
+          <li>Led migration to GitHub Actions workflows and automated macOS development and testing workflows using virtual machines.</li>
+          <li>In Workspace ONE Hub for macOS, delivered XPC integrations, on-demand daemon-based log collection, software distribution, native software catalog, Platform SSO, and profiles and scripts execution based on UEM configurations.</li>
+          <li>Implemented managed preferences for feature flags and macOS restrictions using the Endpoint Security framework and MDM profiles.</li>
+          <li>Designed and built a cross-product solution for log collection across Workspace ONE products, reducing escalation resolution time.</li>
+          <li>Championed code quality, design reviews, and engineering best practices while providing technical guidance to teams.</li>
+        </ul>
       </article>
 
       <article class="job">
-        <div class="dates">Sept 2010 – Feb 2012</div>
-        <div>
-          <h3>Senior Software Engineer</h3>
-          <p class="org">Sourcebits, Bangalore</p>
-          <p>Involved from requirements gathering through design and development. Applications delivered: Nightstand, AccountEdge, Blink booking.</p>
-        </div>
+        <h3>Senior Software Engineer</h3>
+        <p class="org">Sourcebits, Bangalore</p>
+        <p class="dates">Sep 2010 – Feb 2012</p>
+        <ul>
+          <li>Actively involved across requirements gathering, design, and development.</li>
+          <li>Developed and delivered iOS applications including Nightstand, AccountEdge, and Blink Booking.</li>
+        </ul>
       </article>
 
       <article class="job">
-        <div class="dates">Feb 2007 – Sept 2010</div>
-        <div>
-          <h3>Software Engineer</h3>
-          <p class="org">Tekton Technologies, Chennai</p>
-          <p>Started as a graduate engineer working across DRM, J2ME, and iOS development. Self-learned iOS and led the mobile development team. Delivered the iOS apps i15Classic and System Activity Monitors.</p>
-        </div>
+        <h3>Software Engineer</h3>
+        <p class="org">Tekton Technologies, Chennai</p>
+        <p class="dates">Feb 2007 – Sep 2010</p>
+        <ul>
+          <li>Started as a graduate engineer, working across DRM, J2ME, and iOS development.</li>
+          <li>Self-learned iOS and led the mobile development team.</li>
+          <li>Delivered iOS applications including i15Classic and System Activity Monitors.</li>
+        </ul>
       </article>
     </section>
 
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects">
+        <a class="project" href="https://github.com/ilanchezhiank/iProductSearch"><strong>iProductSearch</strong><span>github.com/ilanchezhiank/iProductSearch</span></a>
+        <a class="project" href="https://github.com/ilanchezhiank/iTranslate"><strong>iTranslate</strong><span>github.com/ilanchezhiank/iTranslate</span></a>
+      </div>
+    </section>
+
     <section id="patents">
-      <h2>Patents</h2>
+      <h2>Patents &amp; Innovation</h2>
+      <p class="sub" style="margin-top:0">Granted US patents</p>
       <ul class="patents">
-        <li><code>US9584508B2</code><span>Peer to peer enterprise file sharing</span></li>
-        <li><code>US10708051B2</code><span>Controlled access to data in a sandboxed environment</span></li>
-        <li><code>US20170046339A1</code><span>Multimedia searching</span></li>
-        <li><code>US12079775B2</code><span>Containerized contextual conversation system</span></li>
+        <li><b>US9584508B2</b><span>Peer to peer enterprise file sharing</span></li>
+        <li><b>US10708051B2</b><span>Controlled access to data in a sandboxed environment</span></li>
+        <li><b>US12079775B2</b><span>Containerized contextual conversation system</span></li>
+      </ul>
+      <p class="sub">Published US patent application</p>
+      <ul class="patents">
+        <li><b>US20170046339A1</b><span>Multimedia searching</span></li>
       </ul>
     </section>
   </main>
